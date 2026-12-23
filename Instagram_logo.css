@@ -1,0 +1,45 @@
+.box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+#box1 {
+    height: 200px;
+    width: 200px;
+    background: linear-gradient(135deg, Purple,red,orange,yellow);
+    border-radius: 62px;
+    display: flex;
+    justify-content: center;
+    align-items: center
+}
+
+#box2 {
+    height: 120px;
+    width: 120px;
+    border: 10px solid white;
+    border-radius: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+
+#box3{
+    height: 50px;
+    width: 50px;
+    border: 8px solid white;
+    border-radius: 50%;
+}
+
+#box4{
+    height: 12px;
+
+width: 12px;
+background-color: whitesmoke;
+margin-bottom: 75px;
+border-radius: 50%;
+}
