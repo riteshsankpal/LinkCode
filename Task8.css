@@ -1,0 +1,20 @@
+.box{
+    height: 500px;
+    width: 500px;
+    border: 1px solid black;
+    border-radius: 50%;
+
+ background: conic-gradient(
+red 0deg,red 45deg,
+green 45deg,green 90deg,
+blue 90deg,blue 135deg,
+orange 135deg, orange 180deg,
+yellow 180deg, yellow 225deg,
+black 225deg , black 270deg,
+pink 270deg , pink 315deg,
+rgb(0, 200, 255) 315deg , rgb(0, 200, 255) 360deg
+
+ )
+}
+
+
