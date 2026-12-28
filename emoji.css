@@ -1,0 +1,168 @@
+#box1{
+    height: 700px;
+    width: 675px;
+    background-color: yellow;
+    border-radius: 50%;
+    position: relative;
+    display: flex;
+
+}
+
+#box2{
+    height: 20px;
+    width: 150px;
+    background-color: black;
+    border-radius: 50%;
+    margin-left: 120px;
+    margin-top: 130px;
+    position: relative;
+    display: flex;
+
+    animation:eb1;
+    animation-duration:1s;
+    animation-iteration-count:infinite;
+    animation-timing-function: ease-out;
+
+    
+}
+#box3{
+    height: 20px;
+    width: 150px;
+    background-color: black;
+    border-radius: 50%;
+    margin-left: 120px;
+    margin-top: 130px;
+    position: relative;
+    display: flex;
+
+    animation:eb1;
+    animation-duration:1s;
+    animation-iteration-count:infinite;
+    animation-timing-function: ease-out;
+
+
+}
+#box4{
+    height: 200px;
+    width: 150px;
+    background-color: white;
+    border-radius: 50%;
+    position: relative;
+    display: flex;
+    border: 1px solid black;
+    margin-left: -450px;
+    margin-top: 220px;
+}
+
+
+#box5{
+    height: 200px;
+    width: 150px;
+    background-color: white;
+    border-radius: 50%;
+    position: relative;
+    display: flex;
+    border: 1px solid black;
+    margin-left: 180px;
+    margin-top: 220px;
+}
+
+#box6{
+    height: 100px;
+    width: 300px;
+    background-color: brown;
+    position:relative;
+    display: flex;
+    border-radius: 50%;
+    border: 1px solid black;
+    margin-left: -380px;
+    margin-top: 530px;
+
+    animation: mouth;
+    animation-iteration-count: infinite;
+    animation-duration: 3s;
+    animation-timing-function: ease-in-out;
+
+}
+
+#box7{
+    height: 100px;
+    width: 50px;
+    background-color: black;
+    border-radius: 50%;
+    border: 1px solid whitesmoke;
+    align-items: center;
+    margin-top:50px;
+    margin-left:40px;
+
+    animation: eye;
+    animation-iteration-count: infinite;
+    animation-duration: 3s;
+    animation-timing-function: ease;
+
+    
+}
+
+#box8{
+    height: 100px;
+    width: 50px;
+    background-color: black;
+    border-radius: 50%;
+    border: 1px solid whitesmoke;
+    align-items: center;
+    margin-top:50px;
+    margin-left:40px;
+
+
+    animation: eye;
+    animation-iteration-count: infinite;
+    animation-duration: 3s;
+    animation-timing-function: ease;
+    
+}
+
+@keyframes eb1 {
+    0%{
+top: 0px;
+        left:0px;
+    }
+    100%{
+top : -30px;
+        left:0px;
+    }
+    
+}
+
+
+@keyframes eye {
+    0% {
+        transform: translateX(0px);
+    }
+
+    25% {
+        transform: translateX(-50px);
+    }
+
+    50% {
+        transform: translateX(50px);
+    }
+
+    75% {
+        transform: translateX(0px);
+    }
+
+    100% {
+        transform: translateX(0px);
+    }
+
+}
+
+@keyframes mouth {
+    0%{
+        transform :scale(1);
+
+    }
+    100%{
+        transform :scale(1.25);
+    }
+}
