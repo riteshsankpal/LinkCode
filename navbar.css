@@ -1,0 +1,32 @@
+nav{
+    height: 100px;
+    width: 100%;
+border-radius: 50px;
+border: 5px solid black;
+display: flex;
+justify-content: space-between;
+position: fixed;
+background-color: blanchedalmond;
+
+}
+#img1{
+    height: 50px;
+    width: 50px;
+    padding: 20px;
+    margin-left: 20px;
+    display: flex;
+    justify-content: start;
+}
+
+h1{
+    margin-left: 50px;
+    align-items: center;
+}
+
+ul{
+    width: 100%;
+    display: flex;
+justify-content: center;
+justify-content: space-evenly;
+}
+
