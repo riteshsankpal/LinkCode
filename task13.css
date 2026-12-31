@@ -1,0 +1,74 @@
+nav {
+    height: 70px;
+    background-color: #263238;
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0px 40px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.parent {
+    min-height: 600px;
+    padding: 30px;
+
+    background: linear-gradient(45deg, #a8e6cf, #7ee8a5);
+    text-align: center;
+}
+
+h1 {
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.child {
+    height: 130px;
+    width: 250px;
+
+    background-color: white;
+    border-radius: 10px;
+
+    padding: 15px;
+    text-align: left;
+
+    transition: all 0.5s ease;
+}
+
+.shadow:hover {
+    box-shadow: 5px 5px 20px black;
+}
+
+.move:hover {
+    transform: translateY(-15px);
+}
+
+.rotate:hover {
+    transform: rotate(10deg);
+}
+
+.shrink:hover {
+    transform: scale(0.8);
+}
+
+.grow:hover {
+    transform: scale(1.1);
+}
+
+.skew:hover {
+    transform: skew(10deg);
+}
