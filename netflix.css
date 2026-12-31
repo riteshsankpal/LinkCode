@@ -1,0 +1,105 @@
+body {
+    margin: 0;
+    overflow-x: hidden;
+}
+
+.main {
+    min-height: 100vh;
+    width: 100%;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(./the_netflix_login_background_canada_2024__by_logofeveryt_dh0w8qv-fullview.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    overflow-x: hidden;
+}
+
+#child1 {
+    height: 75px;
+    width: 100%;
+    display: inline-block;
+}
+
+#a1 {
+    position: relative;
+    left: 50px;
+    bottom: 25px;
+    font-size: 50px;
+    color: red;
+}
+
+#iconwrap {
+    position: relative;
+    left: 75%;
+    bottom: 110px;
+}
+
+#lang {
+    height: 50px;
+    width: 150px;
+}
+
+#b1 {
+    background-color: red;
+    color: white;
+    border: none;
+    height: 50px;
+    width: 100px;
+    position: relative;
+    border-radius: 3px;
+    font-size: 20px;
+    bottom: 160px;
+    left: 87.5%;
+}
+
+#main {
+    position: relative;
+    height: 600px;
+    width: 800px;
+    left: 22%;
+    bottom: 130px;
+}
+
+#h1 {
+    position: relative;
+    top: 25%;
+    font-size: 65px;
+    text-align: center;
+
+}
+
+h3 {
+    position: relative;
+    top: 20%;
+    font-size: 25px;
+    text-align: center;
+
+}
+
+#h4 {
+    top: 18%;
+    position: relative;
+    font-size: 25px;
+    text-align: center;
+}
+
+#i1 {
+    position: relative;
+    height: 60px;
+    width: 480px;
+    top: 90px;
+    left: 30px;
+}
+
+#b2 {
+    border: none;
+    height: 67px;
+    width: 230px;
+    border-radius: 3px;
+    position: relative;
+    top: 94px;
+    left: 30px;
+    background-color: red;
+    color: white;
+    font-size: 25px;
+}
